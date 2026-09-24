@@ -1,0 +1,6 @@
+{
+  "name": "Amana Escrow & Artisan Marketplace",
+  "description": "Verified Nigerian artisan marketplace with Paystack escrow protection, community vouching, dispute resolution, and a two-sided customer & connector referral engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
